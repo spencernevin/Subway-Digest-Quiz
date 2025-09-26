@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Subway Franchisee Weekly Digest</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            padding: 20px;
+            color: #333;
+        }
+        h2 {
+            color: #2e8b57;
+        }
+        a {
+            color: #2e8b57;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #1c5c3e;
+            text-decoration: underline;
+        }
+        .button {
+            background-color: #2e8b57;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .quiz-section {
+            margin-top: 30px;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .answer {
+            cursor: pointer;
+            padding: 8px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .correct {
+            background-color: #d4edda;
+            border-color: #28a745;
+        }
+        .incorrect {
+            background-color: #f8d7da;
+            border-color: #dc3545;
+        }
+    </style>
+</head>
+<body>
+    <h1>🥖 Subway Franchisee Weekly Digest</h1>
+    <p><strong>With your host: Spencer Nevin, MFP Extraordinaire</strong><br>Week Ending September 26, 2025</p>
+
+    <h2>🛑 FreedomPay Rollout: Paused Like a Toasty Sub in a Broken Oven</h2>
+    <p>FreedomPay’s rollout is on a 6–8 week timeout while we fix reconciliation and payment issues.</p>
+    <ul>
+        <li><a href="http://thefeed.subway.com/page/27019">Quick Reference Guide</a></li>
+        <li><a href="http://thefeed.subway.com/page/27019">More info on Fiserv access</a></li>
+    </ul>
+
+    <h2>🥗 Fresh Fit Relaunch: Marketing Toolkit That’s Fitter Than a Footlong in Yoga Pants</h2>
+    <p>We’re bringing the healthy vibes back with the Fresh Fit Local Marketing Toolkit.</p>
+    <ul>
+        <li><a href="http://thefeed.subway.com/page/26939">Download the Toolkit</a></li>
+    </ul>
+
+    <h2>🧭 Regional Engagement Meetings: Coming to a City Near You</h2>
+    <p>In 2026, we’re going local with Regional Engagement Meetings.</p>
+    <ul>
+        <li><a href="http://thefeed.subway.com/page/26976">Details & Updates</a></li>
+    </ul>
+
+    <h2>🚚 Sub Combos Are Rolling Out on Third-Party Delivery</h2>
+    <p>All sub combos are now available on DoorDash and Uber Eats menus.</p>
+    <ul>
+        <li><a href="http://thefeed.subway.com/page/20051">Full Update Here</a></li>
+    </ul>
+
+    <h2>🎤 Town Hall Highlights: Damien Harmon Answers It All</h2>
+    <p>From coupons to slicers to sauce drama, Damien Harmon tackled your questions with flair.</p>
+    <ul>
+        <li><a href="http://thefeed.subway.com/page/27054">Full Town Hall Q&A</a></li>
+        <li><a href="http://thefeed.subway.com/page/27054">How to Opt Out</a></li>
+    </ul>
+
+    <h2>🧠 Subway Quiz Time!</h2>
+    <p>Test your knowledge from this week’s updates. Select an answer to see if you're right!</p>
+
+    <div class="quiz-section">
+        <div class="question">
+            <strong>1. What should you do if you’ve received a FreedomPay terminal but haven’t installed it yet?</strong><br>
+            <div class="answer" onclick="check(this, false)">Install it immediately and start using it</div>
+            <div class="answer" onclick="check(this, true)">Keep your Adyen terminal active and store FreedomPay securely</div>
+            <div class="answer" onclick="check(this, false)">Return it to sender</div>
+            <div class="answer" onclick="check(this, false)">Use it only for digital orders</div>
+        </div>
+
+        <div class="question">
+            <strong>2. What’s the purpose of the Fresh Fit Local Marketing Toolkit?</strong><br>
+            <div class="answer" onclick="check(this, false)">To help you slice lettuce more efficiently</div>
+            <div class="answer" onclick="check(this, true)">To support local outreach to gyms, schools, and sports teams</div>
+            <div class="answer" onclick="check(this, false)">To replace the Subway Series menu</div>
+            <div class="answer" onclick="check(this, false)">To train staff on bread baking</div>
+        </div>
+
+        <div class="question">
+            <strong>3. How many Regional Engagement Meetings will be held in 2026?</strong><br>
+            <div class="answer" onclick="check(this, false)">3 total</div>
+            <div class="answer" onclick="check(this, false)">10 total</div>
+            <div class="answer" onclick="check(this, true)">14 total (7 spring + 7 fall)</div>
+            <div class="answer" onclick="check(this, false)">1 big national meeting</div>
+        </div>
+
+        <div class="question">
+            <strong>4. What’s the average increase in check size when combos are included in third-party delivery orders?</strong><br>
+            <div class="answer" onclick="check(this, false)">5%</div>
+            <div class="answer" onclick="check(this, false)">10%</div>
+            <div class="answer" onclick="check(this, true)">20%</div>
+            <div class="answer" onclick="check(this, false)">50%</div>
+        </div>
+    </div>
+
+    <a href="#" class="button">🧠 Take the Full Quiz</a>
+
+    <h2>😄 Humorous Closing</h2>
+    <p>Whether you're slicing lettuce, dodging sauce chargebacks, or explaining to a guest that "extra pickles" doesn't mean a whole jar—remember: you're the hero of the sandwich saga. Stay fresh, stay funny, and keep those ovens warm!</p>
+
+    <script>
+        function check(el, isCorrect) {
+            el.classList.add(isCorrect ? 'correct' : 'incorrect');
+            el.onclick = null;
+        }
+    </script>
+</body>
+</html>
